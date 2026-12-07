@@ -11,7 +11,7 @@
 # quietly coupling the two.
 source "https://rubygems.org"
 
-gem "mcp", "~> 1.11"
+gem "mcp", "~> 1.13"
 # Both are for the hosted endpoint in Phase 6: the SDK's Streamable HTTP transport is a
 # Rack application, and puma serves it. They are pinned here rather than added later so
 # the component keeps one lockfile.
